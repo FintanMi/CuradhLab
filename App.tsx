@@ -1,12 +1,12 @@
 import React from 'react'
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
-import Layout from './components/Layout'
-import Dashboard from './pages/Dashboard'
-import VideoUpload from './pages/VideoUpload'
-import AnalysisDetail from './pages/AnalysisDetail'
-import SessionComparison from './pages/SessionComparison'
-import Experiments from './pages/Experiments'
-import './styles/App.css'
+import Layout from './Layout'
+import Dashboard from './Dashboard'
+import VideoUpload from './VideoUpload'
+import AnalysisDetail from './AnalysisDetail'
+import SessionComparison from './SessionComparison'
+import Experiments from './Experiments'
+import './App.css'
 
 function App() {
   return (
